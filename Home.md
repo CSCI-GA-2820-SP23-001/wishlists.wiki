@@ -1,3 +1,5 @@
+Objective: Create a way to organize a collection of products I wish I had (many lists per customer)
+
 Resource URL: /wishlists
 
 Description:
