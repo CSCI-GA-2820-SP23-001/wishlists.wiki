@@ -3,7 +3,7 @@ Primary requirement:
 * Support CRUD services plus List (10 API calls for our team because, why not?)
 * Each team member implement at least one API call
 
-Expected funcitons:
+Expected functions:
 * List Resources
 * Read a Resource
 * Create a Resource
